@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-green: var(--color-btn);
+  --color-blush-pink: var(--color-primary);
+  --color-warm-beige: var(--color-bg);
+  --color-soft-taupe: var(--color-text-secondary);
+  --color-charcoal: var(--color-text);
+  --color-surface: var(--color-surface-bg);
+}
+
+:root {
+  --color-bg: #F8F5F2;
+  --color-surface-bg: #ffffff;
+  --color-primary: #E8D8D0;
+  --color-accent: #BFA6A0;
+  --color-text: #2C2C2C;
+  --color-text-secondary: #7A6F6B;
+  --color-btn: #4B5B4E;
+}
+
+html.dark {
+  --color-bg: #1E1E1E;
+  --color-surface-bg: #2A2A2A;
+  --color-primary: #BFA6A0;
+  --color-accent: #E8D8D0;
+  --color-text: #F5F2EF;
+  --color-text-secondary: #BFA6A0;
+  --color-btn: #6F8A73;
+}
+
+body {
+  margin: 0;
+  font-family: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+@keyframes kenburns {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.05); }
+}
+
+.animate-\\[kenburns_10s_ease-out_forwards\\] {
+  animation: kenburns 10s ease-out forwards;
+}
